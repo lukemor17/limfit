@@ -1,7 +1,7 @@
 # llmfit
 
 <p align="center">
-  <img src="assets/icon.svg" alt="llmfit icon" width="128" height="128">
+  <img src="icon.svg" alt="llmfit icon" width="128" height="128">
 </p>
 
 **Hundreds of models & providers. One command to find what runs on your hardware.**
